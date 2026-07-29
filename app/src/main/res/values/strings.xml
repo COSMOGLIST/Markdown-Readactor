@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">MKR</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_open_internet">Скачать из интернета</string>
+</resources>
